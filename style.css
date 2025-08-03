@@ -5,7 +5,7 @@
 }
 body {
   height: 100vh;
-  background: linear-gradient(to top right, #fceabb, #f8b500);
+  background: linear-gradient(to top right, #fadf9a, #f8b500);
   font-family: 'Comic Sans MS', cursive, sans-serif;
   overflow: hidden;
   position: relative;
@@ -13,16 +13,15 @@ body {
 header {
   text-align: center;
   padding: 20px;
-  background: rgba(255, 255, 255, 0.4);
-  backdrop-filter: blur(5px);
-  position: absolute;
+  background: #fadf9a;
+  position: fixed;
   top: 0;
   width: 100%;
-  z-index: 1000;
+  height: 90px;
 }
 .animated-header {
   font-size: 2.5rem;
-  color: #ff4081;
+  color: #e22200;
   animation: bounce 2s infinite;
 }
 @keyframes bounce {
@@ -32,6 +31,11 @@ header {
   50% {
     transform: translateY(-10px);
   }
+}
+.quote{
+    background-color: white;
+    font-size: 6px;
+    color:#e22200;
 }
 .gallery {
   position: relative;
@@ -64,12 +68,22 @@ header {
 }
 .card:hover {
   transform: translate(-50%, -50%,-50%,-50%);
-  z-index: 9999;
+  z-index: 1;
   background: rgba(255,255,255,0.9);
   padding: 10px;
   border-radius: 20px;
 }
 .card:hover .text {
   display: block;
+  color: #e22200;
+  animation: bounce 2s infinite;
+}
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
 }
 
